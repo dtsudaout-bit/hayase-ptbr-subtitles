@@ -1,0 +1,9 @@
+{
+  "name": "hayase-ptbr-subtitles",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PT-BR subtitle source extension for Hayase",
+  "scripts": {
+    "check": "node --check src/opensubtitles-v3-ptbr.js"
+  }
+}

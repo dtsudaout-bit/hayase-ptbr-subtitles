@@ -1,0 +1,22 @@
+[
+  {
+    "manifestVersion": 2,
+    "deprecated": false,
+    "name": "OpenSubtitles V3 — PT-BR",
+    "description": "Busca legendas em português (Brasil) pelo addon público OpenSubtitles V3. Sem conta ou API key.",
+    "id": "opensubtitles-v3-ptbr",
+    "version": "0.1.0",
+    "type": "subtitle",
+    "accuracy": "medium",
+    "icon": "https://www.opensubtitles.com/favicon.ico",
+    "media": "sub",
+    "url": "aHR0cHM6Ly9vcGVuc3VidGl0bGVzLXYzLnN0cmVtLmlv",
+    "languages": [
+      "BR",
+      "PT"
+    ],
+    "update": "https://raw.githubusercontent.com/SEU-USUARIO/hayase-ptbr-subtitles/main/index.json",
+    "code": "https://raw.githubusercontent.com/SEU-USUARIO/hayase-ptbr-subtitles/main/dist/opensubtitles-v3-ptbr.js",
+    "rateLimit": 1
+  }
+]
