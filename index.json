@@ -15,8 +15,8 @@
       "BR",
       "PT"
     ],
-    "update": "https://raw.githubusercontent.com/SEU-USUARIO/hayase-ptbr-subtitles/main/index.json",
-    "code": "https://raw.githubusercontent.com/SEU-USUARIO/hayase-ptbr-subtitles/main/dist/opensubtitles-v3-ptbr.js",
+    "update": "https://raw.githubusercontent.com/dtsudaout-bit/hayase-ptbr-subtitles/main/index.json",
+    "code": "https://raw.githubusercontent.com/dtsudaout-bit/hayase-ptbr-subtitles/main/dist/opensubtitles-v3-ptbr.js",
     "rateLimit": 1
   }
 ]
